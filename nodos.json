@@ -1,0 +1,17 @@
+[
+    {
+        "nombre": "Nodo-01",
+        "país": "Chile",
+        "tipo_dispositivo": "Router"
+    },
+    {
+        "nombre": "Nodo-02",
+        "país": "Argentina",
+        "tipo_dispositivo": "Switch"
+    },
+    {
+        "nombre": "Nodo-03",
+        "país": "Perú",
+        "tipo_dispositivo": "Servidor"
+    }
+]
